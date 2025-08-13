@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 1 HTML Assignment</title>
+</head>
+
+<body>
+    <!-- Header is centered and bolded with style element, </b>, and </u> tags -->
+<h1 style="text-align: center;"><u><b>Contact Form</b></u></h1>
+
+<form action="submit" method="post">
+    <fieldset>
+        <legend>Personal Information</legend>
+        
+        <label for="name">Name</label><br>
+        <input type="text" name="name" id="name" placeholder="Enter your name" required><br>
+
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+
+        <label for="message">Message</label><br>
+        <textarea name="message" id="message" rows="5" cols="30" placeholder="Enter your message" required></textarea><br>
+
+        <input type="submit" name="submit" value="Submit">
+        <input type="reset" name="reset" value="Reset">
+    </fieldset>
+    <!-- The following is also centered but for radio buttons -->
+    <center>    
+    <label for="radio">Which of the following was used to find our site?</label><br>
+    <input type="radio" name="sites" id="google" value="google">
+    <label for="sites">Google</label>
+    <input type="radio" name="sites" id="facebook" value="facebook">
+    <label for="sites">Facebook</label>
+    <input type="radio" name="sites" id="twitter" value="twitter">
+    <label for="sites">Twitter</label>
+    <input type="radio" name="sites" id="instagram" value="instagram">
+    <label for="sites">Instagram</label>
+    </center>
+</form>
+<br>
+<br>
+<h2><b><u>Table Structure</u></b></h2>
+
+<table border="3">
+    <thead>
+        <tr>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Quantity</th>
+        </tr>
+    </thead>
+    <tr>
+        <td>Product 1</td>
+        <td>$19.99</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Product 2</td>
+        <td>$9.99</td>
+        <td>20</td>
+    </tr>
+    <tr>
+        <td>Product 3</td>
+        <td>$4.99</td>
+        <td>30</td>
+    </tr>
+</table>
+<br>
+
+<h2><b><u>Navigation Bar</u></b></h2>
+<ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About Us</a></li>
+    <li><a href="#">Contact Us</a></li>
+
+</ul>
+<br>
+
+<h2><u><b>Images</b></u></h2>
+<img src="https://placehold.co/300x200" alt="Image 1">
+<br>
+<img src="Lion.jpeg" alt="Male Lion" width="300" height="400" style="border: 10px solid gold;">
+
+</body>
+</html>
